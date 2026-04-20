@@ -473,12 +473,10 @@ def check_web_tool(config_path: Path, *, tool_name: str, label: str) -> CheckRes
         key_providers = {
             "web_search": {
                 "tavily": "TAVILY_API_KEY",
-                "infoquest": "INFOQUEST_API_KEY",
                 "exa": "EXA_API_KEY",
                 "firecrawl": "FIRECRAWL_API_KEY",
             },
             "web_fetch": {
-                "infoquest": "INFOQUEST_API_KEY",
                 "exa": "EXA_API_KEY",
                 "firecrawl": "FIRECRAWL_API_KEY",
             },

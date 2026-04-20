@@ -184,14 +184,6 @@ SEARCH_PROVIDERS: list[SearchProvider] = [
         extra_config={"max_results": 5},
     ),
     SearchProvider(
-        name="infoquest",
-        display_name="InfoQuest",
-        description="Higher quality vertical search, API key required",
-        use="deerflow.community.infoquest.tools:web_search_tool",
-        env_var="INFOQUEST_API_KEY",
-        extra_config={"search_time_range": 10},
-    ),
-    SearchProvider(
         name="exa",
         display_name="Exa",
         description="Neural + keyword web search, API key required",
@@ -230,15 +222,6 @@ WEB_FETCH_PROVIDERS: list[WebProvider] = [
         use="deerflow.community.exa.tools:web_fetch_tool",
         env_var="EXA_API_KEY",
         tool_name="web_fetch",
-    ),
-    WebProvider(
-        name="infoquest",
-        display_name="InfoQuest",
-        description="API key required",
-        use="deerflow.community.infoquest.tools:web_fetch_tool",
-        env_var="INFOQUEST_API_KEY",
-        tool_name="web_fetch",
-        extra_config={"timeout": 10, "fetch_time": 10, "navigation_timeout": 30},
     ),
     WebProvider(
         name="firecrawl",
